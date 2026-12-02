@@ -6,12 +6,40 @@ C'est le dépôt de départ du TP final du cours « Versionning avec Git et GitH
 
 ## Installation
 
-```bash
+Il faut Python 3.10 ou plus récent et Git.
+
+```
+git clone https://github.com/gestion-notes-keyce-b3/gestion-notes.git
+cd gestion-notes
+```
+
+### Windows
+
+```
 python -m venv .venv
-# Windows (Git Bash) : source .venv/Scripts/activate
-# Linux / macOS      : source .venv/bin/activate
+.venv\Scripts\activate
 pip install -e ".[dev]"
 ```
+
+Dans Git Bash : `source .venv/Scripts/activate` à la place de la 2e ligne.
+
+### Linux
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
+### macOS
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
+Ensuite, activez les hooks du dépôt : `git config core.hooksPath .githooks`.
 
 ## Utilisation
 
