@@ -8,4 +8,3 @@ def test_stats_affichees_apres_le_classement(tmp_path, capsys):
     sortie = capsys.readouterr().out
     assert "Moyenne de la promotion" in sortie
     assert "Taux de réussite" in sortie
-    

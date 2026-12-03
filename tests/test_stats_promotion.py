@@ -7,4 +7,3 @@ def test_moyenne_promotion():
 
 def test_taux_reussite():
     assert taux_reussite([8, 10, 12, 9]) == 0.5
-    
